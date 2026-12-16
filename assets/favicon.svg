@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="One mind, two bodies">
+  <style>@media(prefers-color-scheme:dark){[fill="#161c25"]{fill:#f1f6ff}[fill="#165ac1"]{fill:#74b2ff}}</style>
+  <path fill="#165ac1" fill-rule="evenodd" d="M46 3V37Q31 21 20 38Q32 32 45 46L42 57H46V68Q35 57 23 71Q36 67 46 79V97 Q32 97 28 89Q12 90 13 71Q0 66 6 52Q-2 36 13 30Q18 7 46 3Z M17 49Q28 37 39 49Q28 61 17 49Z"/>
+  <path fill="#161c25" fill-rule="evenodd" d="M54 3C78 4 92 19 92 39V64Q84 92 54 97V72H71Q85 72 85 57V42Q85 27 71 27H54Z M54 36H70Q79 36 79 45V54Q79 63 70 63H54Z M60 49.5A6 6 0 1 0 72 49.5A6 6 0 1 0 60 49.5Z"/>
+</svg>
