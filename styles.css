@@ -243,12 +243,6 @@ summary::after {
 }
 details[open] summary::after { background-size: 100% 1.5px, 0; color: var(--aegean); }
 details p { max-width: 58ch; padding: 0 1.25em 1.5em 0; font-size: .96em; }
-.announcement {
-  font: italic 410 clamp(1.85rem, 2.5vw, 2.9rem)/1.25 var(--serif);
-  letter-spacing: -.03em;
-  color: var(--muted);
-  align-self: center;
-}
 .people {
   margin-top: clamp(2rem, 3.5vw, 4rem);
   padding: 0;
@@ -260,6 +254,8 @@ details p { max-width: 58ch; padding: 0 1.25em 1.5em 0; font-size: .96em; }
 }
 .people li { flex: 1 1 9rem; max-width: 19%; }
 .people a { display: block; }
+.portrait { display: block; overflow: hidden; aspect-ratio: 1; }
+.people a > img, .portrait { margin-bottom: 1.05rem; }
 .people img {
   display: block;
   width: 100%;
@@ -268,7 +264,6 @@ details p { max-width: 58ch; padding: 0 1.25em 1.5em 0; font-size: .96em; }
   object-fit: cover;
   filter: grayscale(1);
   mix-blend-mode: multiply;
-  margin-bottom: 1.05rem;
   transition: filter .3s;
 }
 .people a:is(:hover,:focus-visible) img { filter: none; }
@@ -288,6 +283,15 @@ details p { max-width: 58ch; padding: 0 1.25em 1.5em 0; font-size: .96em; }
   color: var(--muted);
   margin-top: .2rem;
   text-wrap: pretty;
+}
+@media (min-width: 38.01rem) {
+  #speakers .people { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  #speakers li { max-width: none; }
+}
+@media (min-width: 72rem) {
+  #speakers .people { grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: 1.8%; }
+  #speakers .name { font-size: clamp(1rem, 1.32vw, 1.2rem); }
+  #speakers .affiliation { font-size: clamp(.875rem, 1.03vw, .95rem); letter-spacing: -.012em; }
 }
 footer { border-top: 1px solid var(--line); }
 .footer-inner {
@@ -312,7 +316,7 @@ footer a:last-child .icon { transform: rotate(180deg); }
   .lesson { width: 97%; }
   .lesson blockquote { font-size: 1.05rem; }
   .people { column-gap: 2%; }
-  .people img { margin-bottom: .8rem; }
+  .people a > img, .portrait { margin-bottom: .8rem; }
 }
 
 @media (max-width: 56rem) {
@@ -354,7 +358,6 @@ footer a:last-child .icon { transform: rotate(180deg); }
   .lesson blockquote { max-width: 32ch; font-size: 1.16rem; }
   .lead { font-size: 1.29rem; }
   .topics { margin-top: 1.55rem; }
-  .announcement { font-size: 1.7rem; }
   .footer-inner { min-height: 6.25rem; font-size: .875rem; }
 }
 
@@ -366,7 +369,7 @@ footer a:last-child .icon { transform: rotate(180deg); }
     grid-template-rows: 1fr 1fr;
     column-gap: 1.2rem;
   }
-  .people img { grid-row: 1 / -1; margin: 0; }
+  .people a > img, .portrait { grid-row: 1 / -1; margin: 0; }
   .name { align-self: end; }
   .affiliation { margin-top: .08rem; }
   .footer-inner { gap: 1.2rem; font-size: .83rem; line-height: 1.25; }
