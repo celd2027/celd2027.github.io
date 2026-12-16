@@ -190,15 +190,22 @@ h2 svg { width: .58em; height: .58em; margin-top: .155em; color: var(--aegean); 
 .lesson {
   grid-column: 1;
   grid-row: 2 / 4;
-  width: 86%;
-  margin: clamp(2.5rem, 4vw, 4.25rem) 0 0;
+  width: 91%;
+  margin: clamp(1.75rem, 2.7vw, 2.8rem) 0 0;
   text-align: center;
 }
-.lesson img { display: block; width: 100%; height: auto; mix-blend-mode: multiply; }
+.lesson img { display: block; width: 90%; height: auto; margin-inline: auto; mix-blend-mode: multiply; }
 .lesson figcaption {
-  font: 400 clamp(1rem, 1.15vw, 1.125rem)/1.45 var(--serif);
-  color: var(--muted);
+  margin-top: clamp(.85rem, 1.2vw, 1.3rem);
+  font: 400 clamp(1rem, 1.1vw, 1.07rem)/1.45 var(--serif);
 }
+.lesson blockquote {
+  max-width: 35ch;
+  margin: 0 auto .45rem;
+  color: #252e3b;
+  font: italic 450 clamp(1.075rem, 1.4vw, 1.38rem)/1.34 var(--serif);
+}
+.lesson blockquote p { text-wrap: balance; }
 .lesson a { color: var(--deep-blue); text-decoration: underline; text-underline-offset: .18em; }
 .lesson a:hover { color: var(--aegean); }
 .description, .topics { font-size: clamp(1.0625rem, 1.38vw, 1.375rem); letter-spacing: -.012em; }
@@ -302,6 +309,8 @@ footer a:last-child .icon { transform: rotate(180deg); }
 @media (max-width: 65rem) {
   .wrap { width: 89%; }
   .hero-copy { padding-top: 5.8vw; }
+  .lesson { width: 97%; }
+  .lesson blockquote { font-size: 1.05rem; }
   .people { column-gap: 2%; }
   .people img { margin-bottom: .8rem; }
 }
@@ -340,7 +349,9 @@ footer a:last-child .icon { transform: rotate(180deg); }
   section { padding-block: 2.75rem; }
   h2 { font-size: clamp(2.1rem, 7vw, 2.6rem); margin-bottom: .62em; }
   .description, .topics { font-size: 1.05rem; }
-  .lesson { width: min(83%, 20rem); margin: 1.5rem auto 0; }
+  .lesson { width: min(100%, 22rem); margin: 1.6rem auto 0; }
+  .lesson img { width: 82%; }
+  .lesson blockquote { max-width: 32ch; font-size: 1.16rem; }
   .lead { font-size: 1.29rem; }
   .topics { margin-top: 1.55rem; }
   .announcement { font-size: 1.7rem; }
