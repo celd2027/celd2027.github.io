@@ -41,7 +41,6 @@
       <nav aria-label="Workshop">
         <a href="#about">About</a>
         <a href="#speakers">Speakers</a>
-        <a href="#sponsors">Sponsors</a>
         <a href="#organizers">Organizers</a>
         <a class="conference" href="https://roboticsconference.org/">
           RSS 2027 <svg class="icon" aria-hidden="true"><use href="#out"/></svg>
@@ -81,50 +80,34 @@
     </div>
 
     <div class="wrap content">
-      <section id="about" class="split" aria-labelledby="about-title">
-        <h2 id="about-title"><svg aria-hidden="true"><use href="#star"/></svg>About</h2>
-        <div class="description">
-          <p class="lead">Building on advances in cross-embodiment learning and robot design, this workshop asks what we gain by deliberately varying a robot’s body.</p>
-          <p>Which data, skills, and representations can robots share across bodies? How can we choose or change those bodies to make learning more efficient, improve robustness, and expand what robots and AI models can&nbsp;do?</p>
-        </div>
-        <figure class="lesson">
-          <img src="assets/hand-and-hoof.webp" width="960" height="720" loading="lazy"
-               alt="Socrates holds out his open palm as a mechanical ox raises a hoof to meet it.">
-          <figcaption>
-            <blockquote cite="https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0032.tlg002.perseus-eng2:1.4/">
-              <p>“For with a man’s reason and the body of an ox we could not carry out our wishes&nbsp;…”</p>
-            </blockquote>
-            <a href="https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0032.tlg002.perseus-eng2:1.4/#:~:text=the%20body%20of%20an%20ox"
-               title="English translation by E. C. Marchant">Xenophon, <cite>Memorabilia</cite> 1.4.14</a>
-          </figcaption>
-        </figure>
-        <div class="topics">
-          <details>
-            <summary>Across embodiments</summary>
-            <p>What can a model learn about the physical world by observing or experiencing it through many different bodies?</p>
-            <p>What can a monkey balancing on a branch with its tail teach a humanoid robot about using its arms to stay upright?</p>
-          </details>
-          <details>
-            <summary>Over a robot’s lifetime</summary>
-            <p>Would a biped learn to walk faster if it started on training wheels? How can a controller keep the skills it has learned as the robot’s body changes?</p>
-          </details>
-          <details>
-            <summary>Through design</summary>
-            <p>When a robotic hand drops a slippery object, should we change the grip policy, the fingertips, or both? How can we design a body and train its controller together?</p>
-          </details>
+      <section id="about" aria-labelledby="about-title">
+        <div class="intro">
+          <h2 id="about-title"><svg aria-hidden="true"><use href="#star"/></svg>About</h2>
+          <div class="description">
+            <figure class="lesson">
+              <img src="assets/hand-and-hoof.webp" width="960" height="720" loading="lazy"
+                   alt="Socrates holds out his open palm as a mechanical ox raises a hoof to meet it.">
+              <figcaption>
+                <blockquote cite="https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0032.tlg002.perseus-eng2:1.4/">
+                  <p>“For with a man’s reason and the body of an ox we could not carry out our wishes, and the possession of hands without reason is of little&nbsp;worth.”</p>
+                </blockquote>
+                Socrates, in <a href="https://beta.perseus.tufts.edu/urn:cts:greekLit:tlg0032.tlg002.perseus-eng2:1.4/#:~:text=the%20body%20of%20an%20ox"
+                   title="English translation by E. C. Marchant">Xenophon’s <cite>Memorabilia</cite> 1.4.14</a>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="description">
+            <p class="lead">Nearly two and a half millennia after Socrates investigated the interdependence of intelligence and physical capability, we resume the inquiry in his home of Athens, this time in&nbsp;machines.</p>
+            <p class="lead">Building on advances in cross-embodiment learning and robot design, this workshop asks what we gain by deliberately varying a robot’s&nbsp;body.</p>
+            <p>Which data, skills, and representations can robots share across bodies? How can we choose or change those bodies to make learning more efficient, improve robustness, and expand what robots and AI models can&nbsp;do?</p>
+            <p>The workshop will feature short invited talks across several thematic sessions, each followed by audience Q&amp;A, along with a moderated panel and an open community&nbsp;discussion.</p>
+          </div>
         </div>
       </section>
 
       <section id="speakers" aria-labelledby="speakers-title">
         <h2 id="speakers-title"><svg aria-hidden="true"><use href="#star"/></svg>Invited speakers</h2>
         <ul class="people">
-          <li>
-            <a href="https://www.andrewspielberg.com/">
-              <span class="portrait"><img loading="lazy" src="assets/people/andrew.webp" width="480" height="480" alt="" style="scale: 1.09; transform-origin: 50% 100%"></span>
-              <span class="name">Andrew Spielberg <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
-              <span class="affiliation">Carnegie Mellon University</span>
-            </a>
-          </li>
           <li>
             <a href="https://mems.duke.edu/people/boyuan-chen/">
               <span class="portrait"><img loading="lazy" src="assets/people/boyuan.webp" width="480" height="480" alt=""></span>
@@ -160,17 +143,48 @@
               <span class="affiliation">Stanford University</span>
             </a>
           </li>
+          <li>
+            <a href="https://www.andrewspielberg.com/">
+              <span class="portrait"><img loading="lazy" src="assets/people/andrew.webp" width="480" height="480" alt="" style="scale: 1.09; transform-origin: 50% 100%"></span>
+              <span class="name">Andrew Spielberg <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
+              <span class="affiliation">Carnegie Mellon University</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://yswhynot.github.io/">
+              <span class="portrait"><img loading="lazy" src="assets/people/sha.webp" width="600" height="600" alt=""></span>
+              <span class="name">Sha Yi <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
+              <span class="affiliation">New York University, Physical Intelligence</span>
+            </a>
+          </li>
         </ul>
       </section>
 
-      <section id="sponsors" class="split" aria-labelledby="sponsors-title">
-        <h2 id="sponsors-title"><svg aria-hidden="true"><use href="#star"/></svg>Sponsors</h2>
-        <p class="announcement">Coming soon</p>
-      </section>
 
       <section id="organizers" aria-labelledby="organizers-title">
         <h2 id="organizers-title"><svg aria-hidden="true"><use href="#star"/></svg>Co-organizers</h2>
         <ul class="people">
+          <li>
+            <a href="https://lukestrgar.com/">
+              <img loading="lazy" src="assets/people/luke.webp" width="600" height="600" alt="">
+              <span class="name">Luke Strgar<span class="mark" aria-hidden="true">*</span><span class="sr"> (co-lead organizer)</span> <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
+              <span class="affiliation">Northwestern University</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/david-matthews-9b81a5177">
+              <img loading="lazy" src="assets/people/david.webp" width="480" height="480" alt="">
+              <span class="name">David Matthews<span class="mark" aria-hidden="true">*</span><span class="sr"> (co-lead organizer)</span> <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
+              <span class="affiliation">Northwestern University</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://chenyu.dev/">
+              <img loading="lazy" src="assets/people/chen.webp" width="480" height="480" alt="">
+              <span class="name">Chen Yu<span class="mark" aria-hidden="true">*</span><span class="sr"> (co-lead organizer)</span> <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
+              <span class="affiliation">Northwestern University</span>
+            </a>
+          </li>
           <li>
             <a href="https://www.aminmirzaee.com/">
               <img loading="lazy" src="assets/people/amin.webp" width="480" height="480" alt="">
@@ -179,24 +193,10 @@
             </a>
           </li>
           <li>
-            <a href="https://chenyu.dev/">
-              <img loading="lazy" src="assets/people/chen.webp" width="480" height="480" alt="">
-              <span class="name">Chen Yu <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
-              <span class="affiliation">Northwestern University</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://www.linkedin.com/in/david-matthews-9b81a5177">
-              <img loading="lazy" src="assets/people/david.webp" width="480" height="480" alt="">
-              <span class="name">David Matthews <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
-              <span class="affiliation">Northwestern University</span>
-            </a>
-          </li>
-          <li>
-            <a href="https://lukestrgar.com/">
-              <img loading="lazy" src="assets/people/luke.webp" width="265" height="265" alt="">
-              <span class="name">Luke Strgar <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
-              <span class="affiliation">Northwestern University</span>
+            <a href="https://sizhe-li.github.io/">
+              <img loading="lazy" src="assets/people/lester.webp" width="480" height="480" alt="">
+              <span class="name">Lester Li <svg class="icon" aria-hidden="true"><use href="#out"/></svg></span>
+              <span class="affiliation">Massachusetts Institute of Technology</span>
             </a>
           </li>
           <li>
@@ -207,6 +207,7 @@
             </a>
           </li>
         </ul>
+        <p class="legend" aria-hidden="true"><span class="mark">*</span> Co-lead organizer</p>
       </section>
     </div>
   </main>
