@@ -311,17 +311,12 @@ details li::before { content: ""; position: absolute; left: 0; top: .68em; width
   :is(#speakers, #organizers) li { max-width: none; }
 }
 @media (min-width: 48rem) {
-  #speakers .people { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
-@media (min-width: 72rem) {
-  #organizers .people { grid-template-columns: repeat(6, minmax(0, 1fr)); column-gap: 1.8%; }
-  #organizers .name { font-size: clamp(1rem, 1.32vw, 1.2rem); }
-  #organizers .affiliation { font-size: clamp(.875rem, 1.03vw, .95rem); letter-spacing: -.012em; }
+  :is(#speakers, #organizers) .people { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (min-width: 80rem) {
-  #speakers .people { grid-template-columns: repeat(7, minmax(0, 1fr)); column-gap: 1.8%; }
-  #speakers .name { font-size: clamp(.94rem, 1.17vw, 1.09rem); }
-  #speakers .affiliation { font-size: clamp(.84rem, 1vw, .92rem); letter-spacing: -.012em; }
+  :is(#speakers, #organizers) .people { grid-template-columns: repeat(7, minmax(0, 1fr)); column-gap: 1.8%; }
+  :is(#speakers, #organizers) .name { font-size: clamp(.94rem, 1.17vw, 1.09rem); }
+  :is(#speakers, #organizers) .affiliation { font-size: clamp(.84rem, 1vw, .92rem); letter-spacing: -.012em; }
 }
 footer { border-top: 1px solid var(--line); }
 .footer-inner {
