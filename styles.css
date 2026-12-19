@@ -313,9 +313,9 @@ details li::before { content: ""; position: absolute; left: 0; top: .68em; width
 @media (min-width: 48rem) {
   :is(#speakers, #organizers) .people { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
-@media (min-width: 80rem) {
-  :is(#speakers, #organizers) .people { grid-template-columns: repeat(7, minmax(0, 1fr)); column-gap: 1.8%; }
-  :is(#speakers, #organizers) .name { font-size: clamp(.94rem, 1.17vw, 1.09rem); }
+@media (min-width: 84rem) {
+  :is(#speakers, #organizers) .people { grid-template-columns: repeat(8, minmax(0, 1fr)); column-gap: 1.5%; }
+  :is(#speakers, #organizers) .name { font-size: clamp(.875rem, 1.03vw, .96rem); }
   :is(#speakers, #organizers) .affiliation { font-size: clamp(.84rem, 1vw, .92rem); letter-spacing: -.012em; }
 }
 footer { border-top: 1px solid var(--line); }
