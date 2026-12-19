@@ -313,7 +313,7 @@ details li::before { content: ""; position: absolute; left: 0; top: .68em; width
 @media (min-width: 48rem) {
   :is(#speakers, #organizers) .people { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
-@media (min-width: 84rem) {
+@media (min-width: 85rem) {
   :is(#speakers, #organizers) .people { grid-template-columns: repeat(8, minmax(0, 1fr)); column-gap: 1.5%; }
   :is(#speakers, #organizers) .name { font-size: clamp(.875rem, 1.03vw, .96rem); }
   :is(#speakers, #organizers) .affiliation { font-size: clamp(.84rem, 1vw, .92rem); letter-spacing: -.012em; }
